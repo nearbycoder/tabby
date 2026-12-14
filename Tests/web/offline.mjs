@@ -6,12 +6,17 @@ try{
   const ctx=await environment(browser)
   const {page,errors}=await open(ctx,'play/')
   await loaded(page)
-  await page.waitForFunction(async()=>{
+  const deadline=Date.now()+120000
+  while (!await page.evaluate(async()=>{
     const keys=await caches.keys()
     const current=keys.find(x=>x.startsWith('gizmo-nightshift-') && !x.includes('__BUILD_ID__'))
-    if (!current) return false
-    return (await (await caches.open(current)).keys()).length>=13 && navigator.serviceWorker.controller
-  },null,{timeout:120000})
+    if (!current || !navigator.serviceWorker.controller) return false
+    const requests=await (await caches.open(current)).keys()
+    return requests.length===13 && requests.some(req=>req.url.endsWith('/Web.wasm.unityweb'))
+  })) {
+    assert.ok(Date.now()<deadline,'Web player did not finish caching its 13 resources')
+    await page.waitForTimeout(200)
+  }
   await page.keyboard.press('Enter',{delay:160})
   await page.waitForSelector('html[data-page=Hunt]',{state:'attached'})
   await page.waitForTimeout(540)

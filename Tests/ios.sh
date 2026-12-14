@@ -15,9 +15,7 @@ remove_test_simulator() {
 }
 trap remove_test_simulator EXIT
 xcrun simctl bootstatus "$device" -b >/dev/null
-if [[ -n "${GIZMO_WEB_QA:-}" ]]; then
-  xcrun simctl openurl "$device" "${SITE_URL:-https://nearbycoder.github.io/tabby/}play/"
-else
+if [[ -z "${GIZMO_WEB_QA:-}" ]]; then
   xcrun simctl install "$device" Builds/Derived-Simulator/Build/Products/Release-iphonesimulator/GizmosNightShift.app
 fi
 dir="$PWD/Builds/iOS-uitest"

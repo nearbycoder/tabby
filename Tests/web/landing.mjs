@@ -6,6 +6,9 @@ try {
   const {page,errors}=await open(ctx,'')
   await page.waitForSelector('.tile')
   await page.evaluate(()=>document.fonts.ready)
+  // The collections are initialized before the hero artwork finishes
+  // downloading on a slow connection. Still fail if an image is broken.
+  await page.waitForFunction(()=>[...document.images].every(img=>img.complete),null,{timeout:60000})
   const defaultView=await page.evaluate(()=>document.querySelector('.hero .play').href)
   assert.equal(defaultView,base+'play/')
   for(const [width,height] of [[1440,900],[390,844],[320,568],[360,760],[600,800],[741,1024],[768,1024],[844,390],[961,640],[1024,768],[1280,720],[1920,1080],[2560,1080]]){

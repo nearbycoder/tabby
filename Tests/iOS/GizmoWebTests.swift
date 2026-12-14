@@ -1,6 +1,6 @@
 import XCTest
 
-// Run on a new dedicated simulator. The game URL is opened by Tests/ios.sh.
+// Run on a new dedicated simulator. Open the game only once Safari is ready.
 final class GizmoWebTests: XCTestCase {
     @MainActor func testSafariPlayer() throws {
         let safari = XCUIApplication(bundleIdentifier: "com.apple.mobilesafari")
@@ -9,6 +9,8 @@ final class GizmoWebTests: XCTestCase {
         defer { device.orientation = .portrait }
         safari.activate()
         XCTAssertTrue(safari.wait(for: .runningForeground, timeout: 20))
+        let url = try XCTUnwrap(ProcessInfo.processInfo.environment["GIZMO_PLAY_URL"])
+        safari.open(try XCTUnwrap(URL(string: url)))
         func hit(_ x: CGFloat, _ y: CGFloat) -> XCUICoordinate {
             safari.coordinate(withNormalizedOffset: CGVector(dx: x, dy: y))
         }
