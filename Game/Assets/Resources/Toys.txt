@@ -1,0 +1,50 @@
+Lucky Fish|Volley|Knockback|ffcb51|Fires at the closest spirit|Adds a split volley|0.48|11|Bounces off two extra walls
+Snow Pea|Volley|Chill|58edff|Fires at the closest spirit|Adds a split volley|0.39|8|Pierces two extra spirits
+Hot Sauce|Volley|Burn|ff724b|Fires at the closest spirit|Adds a split volley|0.68|12|Splashes on its last hit
+Star Candy|Volley|Chain spark|ce94ff|Fires at the closest spirit|Adds a split volley|0.57|10|Sparks reach twice as far
+Clover Coin|Volley|Life steal|72f8ae|Fires at the closest spirit|Adds a split volley|0.46|9|Pulls gems along its path
+Yarn Ball|Orbit|Knockback|ffcb51|Circles you on a string|Opens a second orbit|0.41|14|Adds one more yarn ball
+Glacier Ring|Orbit|Chill|58edff|Circles you on a string|Opens a second orbit|0.52|14|Chills for three seconds
+Sunflower|Orbit|Burn|ff724b|Circles you on a string|Opens a second orbit|0.48|12|Burns twice as long
+Disco Ball|Orbit|Chain spark|ce94ff|Circles you on a string|Opens a second orbit|0.54|14|Sparks hit 50% harder
+Moon Pearl|Orbit|Life steal|72f8ae|Circles you on a string|Opens a second orbit|0.46|13|Drains faster below half HP
+Jingle Bell|Zap|Knockback|ffcb51|Zaps a chain of spirits|Lightning jumps twice more|1.1|14|Each jump pushes harder
+Polar Plug|Zap|Chill|58edff|Zaps a chain of spirits|Lightning jumps twice more|1.35|16|Jumps reach 50% farther
+Lava Lamp|Zap|Burn|ff724b|Zaps a chain of spirits|Lightning jumps twice more|1.45|16|Each jump adds 10% power
+Cloud Nine|Zap|Chain spark|ce94ff|Zaps a chain of spirits|Lightning jumps twice more|1.3|12|Adds two more chain jumps
+Lucky Bamboo|Zap|Life steal|72f8ae|Zaps a chain of spirits|Lightning jumps twice more|1.28|14|Heals 2 HP per drain
+Pudding Cup|Rain|Knockback|ffcb51|Drops from above in a splash|Drops a second splash|1.1|21|Splashes 25% wider
+Snow Globe|Rain|Chill|58edff|Drops from above in a splash|Drops a second splash|1.28|22|Leaves a delayed ice echo
+Fire Comet|Rain|Burn|ff724b|Drops from above in a splash|Drops a second splash|1.48|24|Center hits deal 60% more
+Soda Pop|Rain|Chain spark|ce94ff|Drops from above in a splash|Drops a second splash|1.35|20|Adds a splash at your paws
+Matcha Mug|Rain|Life steal|72f8ae|Drops from above in a splash|Drops a second splash|1.08|18|Splashes gather loose loot
+Bass Drum|Pulse|Knockback|ffcb51|Sends out a circular pulse|Echoes each pulse|1.48|23|Doubles the pushing force
+Mint Bubble|Pulse|Chill|58edff|Sends out a circular pulse|Echoes each pulse|1.2|16|Pulses reach 30% farther
+Volcano|Pulse|Burn|ff724b|Sends out a circular pulse|Echoes each pulse|1.55|19|Echo spits three embers
+Boom Box|Pulse|Chain spark|ce94ff|Sends out a circular pulse|Echoes each pulse|1.42|17|Adds an offbeat third pulse
+Temple Gong|Pulse|Life steal|72f8ae|Sends out a circular pulse|Echoes each pulse|1.64|22|Heals 2 HP near a boss
+Honey Bee|Buddy|Knockback|ffcb51|A friend shoots at spirits|Calls a second friend|0.48|10|Pierces three extra spirits
+Snow Finch|Buddy|Chill|58edff|A friend shoots at spirits|Calls a second friend|0.58|11|Fires 25% faster on the move
+Pocket Drake|Buddy|Burn|ff724b|A friend shoots at spirits|Calls a second friend|0.72|12|Spreads fire in a wide fan
+Robo Mouse|Buddy|Chain spark|ce94ff|A friend shoots at spirits|Calls a second friend|0.64|11|Shots steer toward targets
+Jade Turtle|Buddy|Life steal|72f8ae|A friend shoots at spirits|Calls a second friend|0.8|15|Heavy shots hit 25% harder
+Paw Mitt|Swipe|Knockback|ffcb51|Sweeps a wide arc ahead|Swipes behind you too|0.76|19|Swats two orbs per sweep
+Frost Fan|Swipe|Chill|58edff|Sweeps a wide arc ahead|Swipes behind you too|0.88|20|Sweeps with 25% more reach
+Sizzle Wand|Swipe|Burn|ff724b|Sweeps a wide arc ahead|Swipes behind you too|0.93|19|Burns deal double damage
+Neon Ribbon|Swipe|Chain spark|ce94ff|Sweeps a wide arc ahead|Swipes behind you too|0.8|16|Sparks jump a second time
+Palm Frond|Swipe|Life steal|72f8ae|Sweeps a wide arc ahead|Swipes behind you too|0.78|16|Sweeps up nearby bells
+Jackbox|Trail|Knockback|ffcb51|Leaves a surprise in your wake|Leaves a double trail|0.86|23|Releases four darts
+Ice Tray|Trail|Chill|58edff|Leaves a surprise in your wake|Leaves a double trail|0.72|17|Traps last nine seconds
+Chili Oil|Trail|Burn|ff724b|Leaves a surprise in your wake|Leaves a double trail|0.96|20|Leaves a second hot spot
+Pop Rocks|Trail|Chain spark|ce94ff|Leaves a surprise in your wake|Leaves a double trail|0.82|16|Springs from farther away
+Catnip Bag|Trail|Life steal|72f8ae|Leaves a surprise in your wake|Leaves a double trail|0.8|18|Lures nearby spirits
+Yo-yo|Return|Knockback|ffcb51|Flies out and back again|Throws a twin on return|0.93|13|Double damage coming back
+Arctic Disc|Return|Chill|58edff|Flies out and back again|Throws a twin on return|0.81|10|Flies wider and faster
+Fire Kite|Return|Burn|ff724b|Flies out and back again|Throws a twin on return|1.18|13|Bursts as it turns around
+Paper Plane|Return|Chain spark|ce94ff|Flies out and back again|Throws a twin on return|1|11|Throws an extra twin
+Duck Float|Return|Life steal|72f8ae|Flies out and back again|Throws a twin on return|1.12|13|Heals 1 HP on a catch
+Pinwheel|Beacon|Knockback|ffcb51|Plants a toy that fires nearby|Keeps two toys active|0.49|10|Also fires behind itself
+Ice Castle|Beacon|Chill|58edff|Plants a toy that fires nearby|Keeps two toys active|0.61|12|Chills spirits at its base
+Festival Lamp|Beacon|Burn|ff724b|Plants a toy that fires nearby|Keeps two toys active|0.67|12|Hotter shots at close range
+Plasma TV|Beacon|Chain spark|ce94ff|Plants a toy that fires nearby|Keeps two toys active|0.59|10|50% more vs elites and bosses
+Lucky Pot|Beacon|Life steal|72f8ae|Plants a toy that fires nearby|Keeps two toys active|0.65|12|Grows a ticket every 8 hits

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Play Gizmo’s Night Shift</title>
+  <meta name="description" content="Play the complete endless rooftop adventure as Gizmo the orange tabby. Collect bells, unlock outfits and evolve 50 cat toys.">
+  <meta name="theme-color" content="#0b1030">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Night Shift">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" href="./assets/app-192.png">
+  <link rel="apple-touch-icon" href="./assets/app-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./screen.css">
+  <script src="./runtime.js" defer></script>
+</head>
+<body>
+  <main id="game">
+    <canvas id="canvas" tabindex="0" aria-label="Gizmo’s Night Shift. Move with WASD, arrows, mouse, touch or left stick. Space, right click, the pounce button or gamepad A to pounce. Escape or P to pause."></canvas>
+    <div id="boot" role="status">
+      <div class="load">
+        <div id="runner" aria-hidden="true"></div>
+        <h1>Gizmo’s Night Shift</h1>
+        <div id="track" role="progressbar" aria-label="Loading the game" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="fill"></div></div>
+        <p id="message">Waking up Gizmo…</p>
+        <button id="retry" hidden>Try again</button>
+      </div>
+      <noscript>Turn on JavaScript to load the game.</noscript>
+    </div>
+    <nav aria-label="Player options" hidden>
+      <a id="home" href="../" aria-label="Game website" title="Back to site">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4v3h4v3h3v3h2v3h-3v6h-6v-6h-4v6H4v-6H1v-3h2V9h3V6h4Z"/></svg>
+      </a>
+      <button id="fullscreen" aria-label="Enter full screen" title="Full screen (F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h8v3H5v5H2Zm20 0v8h-3V5h-5V2ZM2 22v-8h3v5h5v3Zm20 0h-8v-3h5v-5h3Z"/></svg></button>
+    </nav>
+  </main>
+</body>
+</html>

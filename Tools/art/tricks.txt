@@ -1,0 +1,50 @@
+Lucky Fish|Bounces off two extra walls
+Snow Pea|Pierces two extra spirits
+Hot Sauce|Splashes on its last hit
+Star Candy|Sparks reach twice as far
+Clover Coin|Pulls gems along its path
+Yarn Ball|Adds one more yarn ball
+Glacier Ring|Chills for three seconds
+Sunflower|Burns twice as long
+Disco Ball|Sparks hit 50% harder
+Moon Pearl|Drains faster below half HP
+Jingle Bell|Each jump pushes harder
+Polar Plug|Jumps reach 50% farther
+Lava Lamp|Each jump adds 10% power
+Cloud Nine|Adds two more chain jumps
+Lucky Bamboo|Heals 2 HP per drain
+Pudding Cup|Splashes 25% wider
+Snow Globe|Leaves a delayed ice echo
+Fire Comet|Center hits deal 60% more
+Soda Pop|Adds a splash at your paws
+Matcha Mug|Splashes gather loose loot
+Bass Drum|Doubles the pushing force
+Mint Bubble|Pulses reach 30% farther
+Volcano|Echo spits three embers
+Boom Box|Adds an offbeat third pulse
+Temple Gong|Heals 2 HP near a boss
+Honey Bee|Pierces three extra spirits
+Snow Finch|Fires 25% faster on the move
+Pocket Drake|Spreads fire in a wide fan
+Robo Mouse|Shots steer toward targets
+Jade Turtle|Heavy shots hit 25% harder
+Paw Mitt|Swats two orbs per sweep
+Frost Fan|Sweeps with 25% more reach
+Sizzle Wand|Burns deal double damage
+Neon Ribbon|Sparks jump a second time
+Palm Frond|Sweeps up nearby bells
+Jackbox|Releases four darts
+Ice Tray|Traps last nine seconds
+Chili Oil|Leaves a second hot spot
+Pop Rocks|Springs from farther away
+Catnip Bag|Lures nearby spirits
+Yo-yo|Double damage coming back
+Arctic Disc|Flies wider and faster
+Fire Kite|Bursts as it turns around
+Paper Plane|Throws an extra twin
+Duck Float|Heals 1 HP on a catch
+Pinwheel|Also fires behind itself
+Ice Castle|Chills spirits at its base
+Festival Lamp|Hotter shots at close range
+Plasma TV|50% more vs elites and bosses
+Lucky Pot|Grows a ticket every 8 hits

@@ -1,0 +1,31 @@
+Gizmo’s Night Shift 1.0.0
+
+Play online at https://nearbycoder.github.io/tabby/play/
+
+This is the complete Unity WebGL player. Unzip the folder and publish its
+contents together on an HTTPS static file host. The four files inside Build/
+must keep their exact names, including case. The built-in loader handles
+gzip decompression for the .unityweb files.
+
+Opening index.html as a file will not work. To test locally with Python 3,
+open a terminal in the folder containing index.html and run
+
+    python3 -m http.server --bind 127.0.0.1 8080
+
+Then open http://127.0.0.1:8080/ with a WebGL 2 browser. Stop the server with
+Ctrl+C. A browser and device with hardware acceleration are recommended.
+
+The first load needs a connection to the host. On HTTPS or localhost the
+player registers an offline cache. Browser settings, storage availability
+and eviction can affect offline use. Saved runs and unlocks stay in this
+browser profile and are separate from downloads and other hosts.
+
+Move with WASD, the arrows, the left stick, a left mouse hold or a touch
+drag. Pounce with Space, Shift, right click, A or the round double arrow.
+Pause with P, Escape, Start or the button in the upper right. Press F for
+full screen where supported. Select How to play for the full guide.
+
+Source and releases
+https://github.com/nearbycoder/tabby
+
+The player uses the Jersey 10 font. Its license is in assets/Jersey10-OFL.txt.

@@ -1,0 +1,19 @@
+* text=auto
+*.cs text eol=lf
+*.sh text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.jslib text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+# Unity writes an extra space for empty scalar values in its YAML.
+*.meta text eol=lf whitespace=-blank-at-eol
+*.asset text eol=lf whitespace=-blank-at-eol
+*.unity text eol=lf whitespace=-blank-at-eol
+*.png binary
+*.webp binary
+*.jpg binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary
+*.woff2 binary

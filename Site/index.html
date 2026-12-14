@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b102d">
+  <title>Gizmo’s Night Shift — A pixel-art survival game</title>
+  <meta name="description" content="Play a free endless rooftop survival game as Gizmo the tabby. Evolve 50 cat toys, face 120 mischievous spirits, and unlock a new look between shifts.">
+  <meta property="og:title" content="Gizmo’s Night Shift">
+  <meta property="og:description" content="An orange tabby, a city full of spirits, and a very big toy box. Play the full game in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://nearbycoder.github.io/tabby/art/skyline.webp">
+  <meta property="og:url" content="https://nearbycoder.github.io/tabby/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://nearbycoder.github.io/tabby/">
+  <link rel="icon" href="./art/app-64.png">
+  <link rel="apple-touch-icon" href="./art/app-192.png">
+  <link rel="preload" href="./fonts/jersey.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./art/skyline.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./collection.js"></script>
+  <script defer src="./main.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 24"><path d="M4 2h4v2h4v2h3v2h3v2h3v4h-3v2h-3v2h-3v2H8v2H4z"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M9 2h6v8h5v2h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-2h5ZM2 17h3v3h14v-3h3v6H2Z"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="M14 2h5v4h-4v4h-4v4h4v4h4v4h-5v-3h-4v-4H6V9h4V5h4Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M10 2H5v4h4v4h4v4H9v4H5v4h5v-3h4v-4h4V9h-4V5h-4Z"/></symbol>
+    <symbol id="note" viewBox="0 0 24 24"><path d="M7 5h5V3h5V2h5v15h-2v2h-5v-2h-2v-3h2v-2h4V7h-5v1h-4v12H8v2H3v-2H1v-3h2v-2h4Z"/></symbol>
+    <symbol id="source" viewBox="0 0 24 24"><path d="M6 6H3v3H0v6h3v3h3v-3H4V9h2Zm12 0h3v3h3v6h-3v3h-3v-3h2V9h-2ZM13 2h3l-5 20H8Z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M3 3h4v3h3v3h4V6h3V3h4v4h-3v3h-3v4h3v3h3v4h-4v-3h-3v-3h-4v3H7v3H3v-4h3v-3h3v-4H6V7H3Z"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 4h20v3H2Zm0 7h20v3H2Zm0 7h20v3H2Z"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="M10 1h4v6h3v3h6v4h-6v3h-3v6h-4v-6H7v-3H1v-4h6V7h3Z"/></symbol>
+  </svg>
+  <a href="#main" class="skip">Skip to the game</a>
+  <header id="top">
+    <div class="bar wrap">
+      <a class="brand" href="#top" aria-label="Gizmo’s Night Shift home"><img src="art/face.png" alt="" width="46" height="42"><span>Gizmo’s <strong>Night Shift</strong></span></a>
+      <nav id="links" aria-label="Main navigation">
+        <a href="#gameplay">Gameplay</a>
+        <a href="#cats">Wardrobe</a>
+        <a href="#toys">Toy Box</a>
+        <a href="#spirits">Field Guide</a>
+        <a href="#downloads">Downloads</a>
+      </nav>
+      <div class="utility">
+        <button id="sound" class="icon-button" aria-label="Play theme music" title="Play theme music" aria-pressed="false"><svg><use href="#note"/></svg></button>
+        <a class="source-link" href="https://github.com/nearbycoder/tabby" aria-label="View source on GitHub"><svg><use href="#source"/></svg>GitHub</a>
+        <button id="navigation" class="icon-button" aria-label="Open menu" aria-controls="links" aria-expanded="false"><svg><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="game-title">
+      <img class="keyart" src="./art/skyline.webp" alt="" width="1672" height="941" fetchpriority="high">
+      <div class="sky-effects" aria-hidden="true"></div>
+      <div class="hero-inner wrap">
+        <div class="intro">
+          <h1 id="game-title"><img src="./art/title.webp" alt="Gizmo’s Night Shift" width="1774" height="887" fetchpriority="high"></h1>
+          <p>Dodge rooftop spirits, evolve your toys, and survive the night as Gizmo the tabby.</p>
+          <div class="calls">
+            <a class="button play" href="./play/"><svg><use href="#play"/></svg>Play now</a>
+            <a class="button download" href="#downloads"><svg><use href="#download"/></svg>Download</a>
+          </div>
+          <span class="availability">Free to play in your browser</span>
+        </div>
+      </div>
+    </section>
+    <div class="numbers" aria-label="Game highlights">
+      <div class="wrap">
+        <a href="#cats"><i data-art="170"></i><span><b>12</b>Cat looks</span></a>
+        <a href="#toys"><i data-art="125"></i><span><b>50</b>Upgradable toys</span></a>
+        <a href="#spirits"><i data-art="1"></i><span><b>120</b>Spirits</span></a>
+        <a href="#spirits"><i data-art="11"></i><span><b>10</b>District bosses</span></a>
+      </div>
+    </div>
+    <section id="gameplay" class="section wrap gameplay">
+      <div class="reel">
+        <video id="video" width="1280" height="720" preload="none" poster="./media/rooftop.webp" playsinline aria-label="Gameplay from the rooftops of Lantern Row and Sugar Wharf">
+          <source src="./media/gameplay.mp4" type="video/mp4">
+          <track kind="captions" src="./media/captions.vtt" srclang="en" label="English">
+        </video>
+        <button id="watch" aria-label="Watch gameplay, 27 seconds"><span><svg><use href="#play"/></svg></span></button>
+      </div>
+      <div class="copy">
+        <p class="kicker"><svg><use href="#star"/></svg>Gameplay</p>
+        <h2>Rooftops after dark</h2>
+        <p>When the lanterns light up, the snacks come alive. Dodge bouncing dumplings, pounce through flying shrimp, and collect gems to level up. Your toys do the attacking.</p>
+        <p>Every third wave brings a boss. Beat it to shop at the night market, then head to the next district. The night lasts as long as you do.</p>
+        <button class="text-button" data-dialog="controls">View controls <svg><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+    <section class="wardrobe" id="cats">
+      <div class="wrap section">
+        <div class="copy">
+          <p class="kicker"><svg><use href="#star"/></svg>Wardrobe</p>
+          <h2>Meet the night crew</h2>
+          <p>Gizmo starts out orange. Pick any of four tabby colors for free, then spend the bells you collect on eight outfits with new names and perks.</p>
+          <div id="cat-grid" class="grid" role="group" aria-label="Preview a cat"></div>
+        </div>
+        <div class="cat-view" aria-live="polite">
+          <div class="pedestal"><i id="cat-art" data-art="170"></i></div>
+          <h3 id="cat-name">Gizmo</h3>
+          <p id="cat-perk"></p><span id="cat-price"></span>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap box-section" id="toys" aria-labelledby="toy-title">
+      <div class="section-heading">
+        <div><p class="kicker"><svg><use href="#star"/></svg>Collect &amp; evolve</p><h2 id="toy-title">The toy box</h2></div>
+        <p>Start with any toy. Carry up to six per shift. At rank four, each toy evolves and gains its own trick. Keep upgrading for more power.</p>
+      </div>
+      <div class="collection" id="toy-browser"></div>
+    </section>
+    <section id="spirits" class="guide" aria-labelledby="guide-title">
+      <div class="wrap section">
+        <div class="section-heading">
+          <div><p class="kicker"><svg><use href="#star"/></svg>120 spirits</p><h2 id="guide-title">Field guide</h2></div>
+          <p>Get to know the locals before you visit. Pick any starting district in the game’s field guide and watch out for its boss.</p>
+        </div>
+        <div class="collection" id="spirit-browser"></div>
+      </div>
+    </section>
+    <section id="downloads" class="downloads">
+      <div class="wrap section">
+        <div class="runner" aria-hidden="true"></div>
+        <h2>Ready for your shift?</h2>
+        <p>Play the full game for free. Your progress stays on this device.</p>
+        <a class="button play" href="play/"><svg><use href="#play"/></svg>Play in browser</a>
+        <div class="platforms">
+          <a data-file="macOS.zip"><b>macOS</b><span>Universal · ZIP</span></a>
+          <a data-file="Windows.zip"><b>Windows</b><span>64-bit · ZIP</span></a>
+          <a data-file="Linux.tar.gz"><b>Linux</b><span>64-bit · TAR.GZ</span></a>
+          <a data-file="Android.apk"><b>Android</b><span>ARM64 · APK</span></a>
+          <button data-dialog="ios"><b>iPhone &amp; iPad</b><span>Install options</span></button>
+          <a data-file="Web.zip"><b>Web</b><span>Self-host · ZIP</span></a>
+        </div>
+        <p class="fine mac-note">The Mac app isn’t notarized by Apple. If macOS blocks it, you can play in your browser.</p>
+        <p class="fine">Version 1.0.0 <span>·</span> <a href="https://github.com/nearbycoder/tabby/releases/tag/v1.0.0">Release notes &amp; checksums</a></p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">
+    <a class="brand" href="#top"><img src="art/face.png" width="40" height="36" alt="">Gizmo’s Night Shift</a>
+    <div><a data-file="Soundtrack.zip">Soundtrack</a><a href="https://github.com/nearbycoder/tabby">GitHub</a><a href="#top">Back to top ↑</a></div>
+  </div></footer>
+  <dialog id="controls" aria-labelledby="control-title">
+    <button class="icon-button close" aria-label="Close controls"><svg><use href="#close"/></svg></button>
+    <h2 id="control-title">Controls</h2>
+    <dl>
+      <dt>Keyboard</dt><dd>Move with WASD or arrows. Pounce with Space or Shift. Press 1–3 to pick an upgrade, R to reroll, and P or Esc to pause.</dd>
+      <dt>Mouse</dt><dd>Hold the left button to follow the pointer. Right-click to pounce. Click cards and buttons to select them.</dd>
+      <dt>Controller</dt><dd>Use the left stick to move. A pounces or selects, B goes back, X rerolls, and Start pauses. Use the bumpers to turn pages. Remap buttons in Settings.</dd>
+      <dt>Touch</dt><dd>Drag anywhere on the rooftop to move. Tap the gold double arrow to pounce and the top-right button to pause.</dd>
+    </dl>
+    <p class="fine">On the web, press F for full screen where supported.</p>
+  </dialog>
+  <dialog id="ios" aria-labelledby="ios-title">
+    <button class="icon-button close" aria-label="Close install options"><svg><use href="#close"/></svg></button>
+    <h2 id="ios-title">iPhone &amp; iPad</h2>
+    <p>Open the game in Safari. Tap Share, then <strong>Add to Home Screen</strong>. Turn on <strong>Open as Web App</strong> if prompted. Let the game load once while online.</p>
+    <a href="play/" class="button play"><svg><use href="#play"/></svg>Open game</a>
+    <hr>
+    <h3>Native iOS build</h3>
+    <p>The developer download is an unsigned IPA. It needs an Apple signing certificate and provisioning before installation.</p>
+    <a class="text-button" data-file="iOS-unsigned.ipa">Download unsigned IPA <svg><use href="#download"/></svg></a>
+  </dialog>
+</body>
+</html>

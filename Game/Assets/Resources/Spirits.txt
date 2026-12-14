@@ -1,0 +1,120 @@
+Lantern Row|ff8355|Nori|rice|0|0|Chases / Contact|Heads straight for your paws.|Lead the pack into a line.
+Lantern Row|ff8355|Plum Pip|bat|1|0|Weaves / Contact|Watch the zigzag.|Cross behind its next turn.
+Lantern Row|ff8355|Jiggle|jelly|2|0|Leaps / Contact|The wobble gives it away.|Move while it lands.
+Lantern Row|ff8355|Flicker|lantern|3|1|Keeps distance / Spark|Keeps just out of reach.|Circle around its spark.
+Lantern Row|ff8355|Skipper|shrimp|4|0|Charges / Contact|A straight red line means|this shrimp is about to dash.
+Lantern Row|ff8355|Big Bao|dumpling|5|0|Lumbers / Contact|Slow feet, thick wrapper.|Let your toys work on it.
+Lantern Row|ff8355|Boba Bob|tea|6|2|Orbits / Fan|Boba comes in threes.|Slip between the pearls.
+Lantern Row|ff8355|Lolly|ice|7|3|Flanks / Frost|Cuts across your path.|A purple hit slows you down.
+Lantern Row|ff8355|Rollie|roll|8|4|Rushes / Trail|Leaves a hot rice trail.|Change lanes after the rush.
+Lantern Row|ff8355|Cubey|tofu|9|5|Guards / Pulse|Pauses to charge up.|Leave the red circle early.
+Lantern Row|ff8355|Tako Pop|takoyaki|10|6|Blinks / Split|Pops up right beside you.|Save room for two more.
+Lantern Row|ff8355|Lord Ramen|ramen|11|0|Broth tide|Dodge the noodle fan.|Jump the row of broth pools.
+Sugar Wharf|ff86bb|Sprinkles|donut|1|1|Weaves / Spark|Read the icing swirl.|Sidestep each sugar spark.
+Sugar Wharf|ff86bb|Flan Fran|flan|2|1|Leaps / Spark|Count a bounce, then pause.|A spark can follow the hop.
+Sugar Wharf|ff86bb|Meringue|cake|3|2|Keeps distance / Fan|Likes to keep a gap.|Three crumbs spread wide.
+Sugar Wharf|ff86bb|Waffle|cone|4|1|Charges / Spark|Charges in a straight line.|Dodge the cone and the spark.
+Sugar Wharf|ff86bb|Mallow|macaron|0|1|Chases / Spark|Sticks to your heels.|Weave to miss the sparks.
+Sugar Wharf|ff86bb|Knotty|pretzel|5|1|Lumbers / Spark|That crust takes a while.|Pass on the open side.
+Sugar Wharf|ff86bb|Cloud Puff|cotton|7|4|Flanks / Trail|Pink fluff cuts the corner.|Check the trail before turning.
+Sugar Wharf|ff86bb|Bisco|cookie|9|6|Guards / Split|This cookie breaks in two.|Lure it away from the edge.
+Sugar Wharf|ff86bb|Jam Jar|jam|6|3|Orbits / Frost|Loops around the table.|Purple jam slows your paws.
+Sugar Wharf|ff86bb|Pie Spy|pie|8|5|Rushes / Pulse|The filling gets hot fast.|Pounce beyond its pulse.
+Sugar Wharf|ff86bb|Choco Chip|choc|10|7|Blinks / Spiral|Blinks to a new spot.|Leave gaps for flying chips.
+Sugar Wharf|ff86bb|Queen Sundae|sundae|11|1|Sugar rush|Find a gap in the icy ring.|Move off the syrup mark.
+Koi Canal|46e8f1|Click Clack|crab|7|0|Flanks / Contact|Cuts you off sideways.|Turn back to fool the crab.
+Koi Canal|46e8f1|Medusa|medusa|3|3|Keeps distance / Frost|Tentacles keep their distance.|Watch for a slow purple orb.
+Koi Canal|46e8f1|Flash Fin|angler|5|2|Lumbers / Fan|Big fish, wide fan.|Give its lights room to pass.
+Koi Canal|46e8f1|Inky|squid|4|2|Charges / Fan|The line marks a squid dash.|Look for ink in three lanes.
+Koi Canal|46e8f1|Chomp|shark|8|6|Rushes / Split|One big bite becomes two.|Leave space after the rush.
+Koi Canal|46e8f1|Velvet Ray|ray|1|2|Weaves / Fan|Glides in sweeping turns.|Step past the outermost orb.
+Koi Canal|46e8f1|Pearl|shell|9|7|Guards / Spiral|Hides in a shell at first.|The spray goes all around.
+Koi Canal|46e8f1|Puff|puffer|0|2|Chases / Fan|Heads right for you.|Keep a gap between the spines.
+Koi Canal|46e8f1|Ghost Koi|koi|6|4|Orbits / Trail|Circles leave a wake.|Check for red pools behind it.
+Koi Canal|46e8f1|Suction Cup|octo|2|2|Leaps / Fan|Wait for the landing.|Dodge the three bubbles.
+Koi Canal|46e8f1|Stella|starfish|10|8|Blinks / Orbitals|Can blink across the deck.|Give its tiny moon room.
+Koi Canal|46e8f1|Admiral Blue|whale|11|2|Tidal wave|Move across the first fan.|Watch for a slow icy echo.
+Moss Garden|79ef9a|Button|mushroom|2|3|Leaps / Frost|Each cap lands with a hop.|Skip the purple spores.
+Moss Garden|79ef9a|Rutabaga|turnip|0|3|Chases / Frost|Follows like a hungry root.|Chill makes escape harder.
+Moss Garden|79ef9a|Bonsai|pot|9|0|Guards / Contact|Slow starts hide a sprint.|Do not get boxed in.
+Moss Garden|79ef9a|Croak|frog|4|3|Charges / Frost|Jumps along the warning line.|Save a pounce for the chill.
+Moss Garden|79ef9a|Buzz|bee|1|3|Weaves / Frost|Swerves before it passes.|Duck around the icy sting.
+Moss Garden|79ef9a|Moonwing|moth|6|5|Orbits / Pulse|Circles like a moth at dusk.|Stay outside the red glow.
+Moss Garden|79ef9a|Stag|beetle|8|7|Rushes / Spiral|One rush, six bright sparks.|Cross after the beetle passes.
+Moss Garden|79ef9a|Root Rocket|carrot|7|1|Flanks / Spark|Tries to get ahead of you.|Cut back after its spark.
+Moss Garden|79ef9a|Oakling|acorn|10|9|Blinks / Comets|Drops in with little warning.|Leave the marked landing spot.
+Moss Garden|79ef9a|Slick|snail|5|3|Lumbers / Frost|A snail can take its time.|An icy hit makes you slow too.
+Moss Garden|79ef9a|Snap Trap|snap|3|4|Keeps distance / Trail|Backs away to leave a trail.|Wait for the soil to cool.
+Moss Garden|79ef9a|Bloomzilla|bloom|11|3|Petal fan|A flower of red rings opens.|Escape through a petal gap.
+Coin Arcade|ce99ff|Quarter|coin|0|4|Chases / Trail|Rolls after the nearest cat.|Do not follow its hot trail.
+Coin Arcade|ce99ff|Switch|joystick|9|1|Guards / Spark|Waits for you to come close.|Change direction at the spark.
+Coin Arcade|ce99ff|Pad Pal|pad|7|2|Flanks / Fan|Plays ahead of your moves.|Thread the three bright dots.
+Coin Arcade|ce99ff|Lucky Six|dice|2|4|Leaps / Trail|Bounces like a loaded die.|Check where it last landed.
+Coin Arcade|ce99ff|The Claw|claw|3|5|Keeps distance / Pulse|Keeps you at arm's length.|Stay clear of the grab zone.
+Coin Arcade|ce99ff|Saucer|ufo|6|6|Orbits / Split|Circles like a tiny UFO.|Two smaller ships break away.
+Coin Arcade|ce99ff|Bit Bot|bot|5|4|Lumbers / Trail|Slow steps heat the tiles.|Cross behind it once they fade.
+Coin Arcade|ce99ff|Static|tv|10|0|Blinks / Contact|Changes channels in a flash.|Avoid the new signal circle.
+Coin Arcade|ce99ff|Mixtape|tape|4|4|Charges / Trail|Rushes through the chorus.|Watch the tape it leaves.
+Coin Arcade|ce99ff|Extra Life|heart|1|4|Weaves / Trail|A heart with bad intentions.|Skip its flickering trail.
+Coin Arcade|ce99ff|Turbo|cart|8|8|Rushes / Orbitals|Dashes with a satellite.|Dodge wider than the shell.
+Coin Arcade|ce99ff|High Score|cabinet|11|4|Pixel storm|Seven marks fill a row.|Pounce into a clear lane.
+Toy Parade|ffdc72|Tip Top|top|8|9|Rushes / Comets|Spins up for a sprint.|Step off the falling star.
+Toy Parade|ffdc72|Paper Pilot|plane|4|5|Charges / Pulse|A paper plane flies straight.|Watch for the landing pulse.
+Toy Parade|ffdc72|Patch|bear|5|5|Lumbers / Pulse|Big hugs need plenty of room.|Stay outside the red ring.
+Toy Parade|ffdc72|Locomoco|train|7|5|Flanks / Pulse|Tries to head you off.|Cross the tracks before a pulse.
+Toy Parade|ffdc72|Squeak|duck|0|5|Chases / Pulse|Follows like a little duck.|Get clear before it squeaks.
+Toy Parade|ffdc72|Windup|mouse|10|1|Blinks / Spark|Reappears when wound up.|Look for a tiny spark.
+Toy Parade|ffdc72|Skytail|kite|1|5|Weaves / Pulse|Sways with every gust.|Avoid the spreading ring.
+Toy Parade|ffdc72|Pop Pop|balloon|3|6|Keeps distance / Split|Floats just out of reach.|Two balloons hide inside.
+Toy Parade|ffdc72|Daruma|doll|9|2|Guards / Fan|Sits still, then rolls closer.|Split the three red sparks.
+Toy Parade|ffdc72|Spring Jack|jack|2|5|Leaps / Pulse|Leaps before a big pulse.|Wait outside the landing zone.
+Toy Parade|ffdc72|Drumroll|drum|6|7|Orbits / Spiral|Marches around you in time.|Six beats spread in a ring.
+Toy Parade|ffdc72|Captain Cork|ship|11|5|Toy parade|Little toys join the parade.|Swerve past the fast fan.
+Moon Temple|ffd682|Tengu|tengu|4|6|Charges / Split|Dashes in a straight line.|Two masks drift from the first.
+Moon Temple|ffd682|Kappa|kappa|2|6|Leaps / Split|Hops in and out of crowds.|Leave space for the twins.
+Moon Temple|ffd682|Wisp|ghostfire|1|6|Weaves / Split|Flickers from side to side.|Two small flames take its place.
+Moon Temple|ffd682|Rumble|storm|3|7|Keeps distance / Spiral|Stays just beyond the storm.|Find a gap in the sparks.
+Moon Temple|ffd682|Seal|paper|7|6|Flanks / Split|Drifts ahead of your route.|Its paper splits in half.
+Moon Temple|ffd682|Parasol|umbrella|8|0|Rushes / Contact|The red line is a runway.|Step out before it opens.
+Moon Temple|ffd682|Kitsune|fox|10|2|Blinks / Fan|Blinks to surprise you.|Mind the three fox lights.
+Moon Temple|ffd682|Gate Guard|gate|9|3|Guards / Frost|Waits at the gate.|Purple orbs slow your escape.
+Moon Temple|ffd682|Chime|chime|5|6|Lumbers / Split|The heavy bell lags behind.|Two little bells fall away.
+Moon Temple|ffd682|Wish Knot|knot|6|8|Orbits / Orbitals|Two circles, one string.|Give the outer charm room.
+Moon Temple|ffd682|Dust Bunny|dust|0|6|Chases / Split|Comes straight for your scarf.|Two tufts bounce out.
+Moon Temple|ffd682|Lantern Oni|oni|11|6|Fire dance|Two rings spin out of sync.|Wait for the faster one to pass.
+Cinder Works|ff705e|Kettle|kettle|5|7|Lumbers / Spiral|Takes time to boil.|Steam shoots in six directions.
+Cinder Works|ff705e|Rivet|bolt|0|7|Chases / Spiral|Clings to your heels.|Sidestep the circle of sparks.
+Cinder Works|ff705e|Sprocket|gear|8|1|Rushes / Spark|The cog rolls in a rush.|Watch for a stray spark.
+Cinder Works|ff705e|Polarity|magnet|6|9|Orbits / Comets|Takes a curved path.|Leave the marked tile quickly.
+Cinder Works|ff705e|Bright Idea|bulb|3|8|Keeps distance / Orbitals|Floats just out of reach.|Keep clear of its live wire.
+Cinder Works|ff705e|Zip Cab|car|4|7|Charges / Spiral|Rushes down a red lane.|Check both ways for sparks.
+Cinder Works|ff705e|Spark|ember|2|7|Leaps / Spiral|Hops like a coal in the fire.|Hot embers spread in a ring.
+Cinder Works|ff705e|Dry Cell|battery|9|4|Guards / Trail|Pauses to recharge.|Watch for hot patches behind it.
+Cinder Works|ff705e|Piston Pete|piston|7|7|Flanks / Spiral|Heads off your escape.|Slide through the spinning ring.
+Cinder Works|ff705e|Tin Can|can|10|3|Blinks / Frost|Rattles into a new spot.|Purple sparks slow you down.
+Cinder Works|ff705e|Fan Club|fan|1|7|Weaves / Spiral|Swerves with each rotation.|Wait for a gap in the blades.
+Cinder Works|ff705e|Iron Furnace|forge|11|7|Overheat|The air around it heats up.|Leave the big ring at once.
+Gloam Grove|b58af6|Jack O|pumpkin|2|8|Leaps / Orbitals|Hops with a ghost light.|Clear both when it lands.
+Gloam Grove|b58af6|Haystack|straw|9|8|Guards / Orbitals|Holds its post at first.|A light circles the straw.
+Gloam Grove|b58af6|Wick|candle|3|9|Keeps distance / Comets|Drifts away to cast a spell.|Do not stop on a red mark.
+Gloam Grove|b58af6|Mist|spirit|0|8|Chases / Orbitals|Follows softly in the dark.|Watch the spark in the fog.
+Gloam Grove|b58af6|Silky|spider|7|8|Flanks / Orbitals|Crawls across your path.|A little orb guards its web.
+Gloam Grove|b58af6|Treasure|chest|5|8|Lumbers / Orbitals|That chest moves slowly.|Keep a paw off the orbiting gem.
+Gloam Grove|b58af6|Corbin|crow|4|8|Charges / Orbitals|The crow charges straight.|Give its extra light space.
+Gloam Grove|b58af6|Fang|fang|10|4|Blinks / Trail|Blinks into the shadows.|Its old trail can still bite.
+Gloam Grove|b58af6|Hex|witch|6|0|Orbits / Contact|Flies in a wide circle.|Slip through the open center.
+Gloam Grove|b58af6|Mummy|mummy|8|2|Rushes / Fan|Rushes out of the tomb.|Dodge the three ghost lights.
+Gloam Grove|b58af6|Spore|spore|1|8|Weaves / Orbitals|Wobbles with the wind.|A satellite guards the cap.
+Gloam Grove|b58af6|Count Plum|royalbat|11|8|Night flock|Watch for the middle frost.|Four red circles close in.
+Starfall Station|86baff|Twinkle|star|1|9|Weaves / Comets|Waves from side to side.|Keep clear of falling stars.
+Starfall Station|86baff|Comet|comet|4|9|Charges / Comets|Makes a bright, fast dash.|Leave the red impact spot.
+Starfall Station|86baff|Terra|globe|5|9|Lumbers / Comets|A planet takes time to turn.|Move when the ground glows.
+Starfall Station|86baff|Crater|rock|2|9|Leaps / Comets|Bounces in low gravity.|Mind the next landing mark.
+Starfall Station|86baff|Halo|planet|6|1|Orbits / Spark|Circles like a little planet.|Dodge the single star.
+Starfall Station|86baff|Visitor|alien|10|5|Blinks / Pulse|Blinks out of a tiny ship.|Back out of the glowing ring.
+Starfall Station|86baff|Zoom|rocket|8|3|Rushes / Frost|Takes off down the red line.|Frost slows your next move.
+Starfall Station|86baff|Orbit|astro|7|9|Flanks / Comets|Floats across your route.|Do not stand in the target.
+Starfall Station|86baff|Eclipse|eclipse|9|9|Guards / Comets|Waits in the shadows.|Keep moving past the red marks.
+Starfall Station|86baff|Helios|sun|3|0|Keeps distance / Contact|Hovers at a distance.|It still hurts to touch the sun.
+Starfall Station|86baff|Lumen|moon|0|9|Chases / Comets|Follows the brightest bell.|Step off the moonlit mark.
+Starfall Station|86baff|Star Eater|cosmos|11|9|Gravity well|A spiral forms around you.|Slip through the icy star ring.

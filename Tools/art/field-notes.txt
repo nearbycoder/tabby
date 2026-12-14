@@ -1,0 +1,120 @@
+Nori|Heads straight for your paws.|Lead the pack into a line.
+Plum Pip|Watch the zigzag.|Cross behind its next turn.
+Jiggle|The wobble gives it away.|Move while it lands.
+Flicker|Keeps just out of reach.|Circle around its spark.
+Skipper|A straight red line means|this shrimp is about to dash.
+Big Bao|Slow feet, thick wrapper.|Let your toys work on it.
+Boba Bob|Boba comes in threes.|Slip between the pearls.
+Lolly|Cuts across your path.|A purple hit slows you down.
+Rollie|Leaves a hot rice trail.|Change lanes after the rush.
+Cubey|Pauses to charge up.|Leave the red circle early.
+Tako Pop|Pops up right beside you.|Save room for two more.
+Lord Ramen|Dodge the noodle fan.|Jump the row of broth pools.
+Sprinkles|Read the icing swirl.|Sidestep each sugar spark.
+Flan Fran|Count a bounce, then pause.|A spark can follow the hop.
+Meringue|Likes to keep a gap.|Three crumbs spread wide.
+Waffle|Charges in a straight line.|Dodge the cone and the spark.
+Mallow|Sticks to your heels.|Weave to miss the sparks.
+Knotty|That crust takes a while.|Pass on the open side.
+Cloud Puff|Pink fluff cuts the corner.|Check the trail before turning.
+Bisco|This cookie breaks in two.|Lure it away from the edge.
+Jam Jar|Loops around the table.|Purple jam slows your paws.
+Pie Spy|The filling gets hot fast.|Pounce beyond its pulse.
+Choco Chip|Blinks to a new spot.|Leave gaps for flying chips.
+Queen Sundae|Find a gap in the icy ring.|Move off the syrup mark.
+Click Clack|Cuts you off sideways.|Turn back to fool the crab.
+Medusa|Tentacles keep their distance.|Watch for a slow purple orb.
+Flash Fin|Big fish, wide fan.|Give its lights room to pass.
+Inky|The line marks a squid dash.|Look for ink in three lanes.
+Chomp|One big bite becomes two.|Leave space after the rush.
+Velvet Ray|Glides in sweeping turns.|Step past the outermost orb.
+Pearl|Hides in a shell at first.|The spray goes all around.
+Puff|Heads right for you.|Keep a gap between the spines.
+Ghost Koi|Circles leave a wake.|Check for red pools behind it.
+Suction Cup|Wait for the landing.|Dodge the three bubbles.
+Stella|Can blink across the deck.|Give its tiny moon room.
+Admiral Blue|Move across the first fan.|Watch for a slow icy echo.
+Button|Each cap lands with a hop.|Skip the purple spores.
+Rutabaga|Follows like a hungry root.|Chill makes escape harder.
+Bonsai|Slow starts hide a sprint.|Do not get boxed in.
+Croak|Jumps along the warning line.|Save a pounce for the chill.
+Buzz|Swerves before it passes.|Duck around the icy sting.
+Moonwing|Circles like a moth at dusk.|Stay outside the red glow.
+Stag|One rush, six bright sparks.|Cross after the beetle passes.
+Root Rocket|Tries to get ahead of you.|Cut back after its spark.
+Oakling|Drops in with little warning.|Leave the marked landing spot.
+Slick|A snail can take its time.|An icy hit makes you slow too.
+Snap Trap|Backs away to leave a trail.|Wait for the soil to cool.
+Bloomzilla|A flower of red rings opens.|Escape through a petal gap.
+Quarter|Rolls after the nearest cat.|Do not follow its hot trail.
+Switch|Waits for you to come close.|Change direction at the spark.
+Pad Pal|Plays ahead of your moves.|Thread the three bright dots.
+Lucky Six|Bounces like a loaded die.|Check where it last landed.
+The Claw|Keeps you at arm's length.|Stay clear of the grab zone.
+Saucer|Circles like a tiny UFO.|Two smaller ships break away.
+Bit Bot|Slow steps heat the tiles.|Cross behind it once they fade.
+Static|Changes channels in a flash.|Avoid the new signal circle.
+Mixtape|Rushes through the chorus.|Watch the tape it leaves.
+Extra Life|A heart with bad intentions.|Skip its flickering trail.
+Turbo|Dashes with a satellite.|Dodge wider than the shell.
+High Score|Seven marks fill a row.|Pounce into a clear lane.
+Tip Top|Spins up for a sprint.|Step off the falling star.
+Paper Pilot|A paper plane flies straight.|Watch for the landing pulse.
+Patch|Big hugs need plenty of room.|Stay outside the red ring.
+Locomoco|Tries to head you off.|Cross the tracks before a pulse.
+Squeak|Follows like a little duck.|Get clear before it squeaks.
+Windup|Reappears when wound up.|Look for a tiny spark.
+Skytail|Sways with every gust.|Avoid the spreading ring.
+Pop Pop|Floats just out of reach.|Two balloons hide inside.
+Daruma|Sits still, then rolls closer.|Split the three red sparks.
+Spring Jack|Leaps before a big pulse.|Wait outside the landing zone.
+Drumroll|Marches around you in time.|Six beats spread in a ring.
+Captain Cork|Little toys join the parade.|Swerve past the fast fan.
+Tengu|Dashes in a straight line.|Two masks drift from the first.
+Kappa|Hops in and out of crowds.|Leave space for the twins.
+Wisp|Flickers from side to side.|Two small flames take its place.
+Rumble|Stays just beyond the storm.|Find a gap in the sparks.
+Seal|Drifts ahead of your route.|Its paper splits in half.
+Parasol|The red line is a runway.|Step out before it opens.
+Kitsune|Blinks to surprise you.|Mind the three fox lights.
+Gate Guard|Waits at the gate.|Purple orbs slow your escape.
+Chime|The heavy bell lags behind.|Two little bells fall away.
+Wish Knot|Two circles, one string.|Give the outer charm room.
+Dust Bunny|Comes straight for your scarf.|Two tufts bounce out.
+Lantern Oni|Two rings spin out of sync.|Wait for the faster one to pass.
+Kettle|Takes time to boil.|Steam shoots in six directions.
+Rivet|Clings to your heels.|Sidestep the circle of sparks.
+Sprocket|The cog rolls in a rush.|Watch for a stray spark.
+Polarity|Takes a curved path.|Leave the marked tile quickly.
+Bright Idea|Floats just out of reach.|Keep clear of its live wire.
+Zip Cab|Rushes down a red lane.|Check both ways for sparks.
+Spark|Hops like a coal in the fire.|Hot embers spread in a ring.
+Dry Cell|Pauses to recharge.|Watch for hot patches behind it.
+Piston Pete|Heads off your escape.|Slide through the spinning ring.
+Tin Can|Rattles into a new spot.|Purple sparks slow you down.
+Fan Club|Swerves with each rotation.|Wait for a gap in the blades.
+Iron Furnace|The air around it heats up.|Leave the big ring at once.
+Jack O|Hops with a ghost light.|Clear both when it lands.
+Haystack|Holds its post at first.|A light circles the straw.
+Wick|Drifts away to cast a spell.|Do not stop on a red mark.
+Mist|Follows softly in the dark.|Watch the spark in the fog.
+Silky|Crawls across your path.|A little orb guards its web.
+Treasure|That chest moves slowly.|Keep a paw off the orbiting gem.
+Corbin|The crow charges straight.|Give its extra light space.
+Fang|Blinks into the shadows.|Its old trail can still bite.
+Hex|Flies in a wide circle.|Slip through the open center.
+Mummy|Rushes out of the tomb.|Dodge the three ghost lights.
+Spore|Wobbles with the wind.|A satellite guards the cap.
+Count Plum|Watch for the middle frost.|Four red circles close in.
+Twinkle|Waves from side to side.|Keep clear of falling stars.
+Comet|Makes a bright, fast dash.|Leave the red impact spot.
+Terra|A planet takes time to turn.|Move when the ground glows.
+Crater|Bounces in low gravity.|Mind the next landing mark.
+Halo|Circles like a little planet.|Dodge the single star.
+Visitor|Blinks out of a tiny ship.|Back out of the glowing ring.
+Zoom|Takes off down the red line.|Frost slows your next move.
+Orbit|Floats across your route.|Do not stand in the target.
+Eclipse|Waits in the shadows.|Keep moving past the red marks.
+Helios|Hovers at a distance.|It still hurts to touch the sun.
+Lumen|Follows the brightest bell.|Step off the moonlit mark.
+Star Eater|A spiral forms around you.|Slip through the icy star ring.

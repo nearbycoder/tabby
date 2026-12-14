@@ -1,0 +1,13 @@
+{
+  "name": "gizmo-web-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node landing.mjs && node smoke.mjs && node inputs.mjs && node audio.mjs",
+    "test:offline": "node offline.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.0"
+  }
+}
