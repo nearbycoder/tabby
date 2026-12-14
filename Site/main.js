@@ -10,7 +10,7 @@ function art(node,index) {
 }
 document.querySelectorAll('[data-art]').forEach(node=>art(node,Number(node.dataset.art)))
 for(const link of document.querySelectorAll('[data-file]')) {
-  link.href='https://github.com/nearbycoder/tabby/releases/download/v1.0.0/GizmosNightShift-'+link.dataset.file
+  link.href='https://github.com/nearbycoder/tabby/releases/download/v1.0.1/GizmosNightShift-'+link.dataset.file
   if(link.closest('.platforms'))link.insertAdjacentHTML('beforeend',icon('download'))
 }
 for(let i=0;i<26;i++){

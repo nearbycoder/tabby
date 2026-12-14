@@ -37,7 +37,7 @@ Use **Pause → Save & exit** to keep a shift. The game also saves at checkpoint
 
 ## Where to play
 
-[The full WebGL game](https://nearbycoder.github.io/tabby/play/) needs WebGL 2 and WebAssembly. On a compatible browser, load it online once to populate the offline cache. [Release downloads](https://github.com/nearbycoder/tabby/releases/tag/v1.0.0) include SHA-256 checksums.
+[The full WebGL game](https://nearbycoder.github.io/tabby/play/) needs WebGL 2 and WebAssembly. On a compatible browser, load it online once to populate the offline cache. [Release downloads](https://github.com/nearbycoder/tabby/releases/tag/v1.0.1) include SHA-256 checksums.
 
 | Platform | Package |
 | --- | --- |

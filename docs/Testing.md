@@ -1,4 +1,4 @@
-# Version 1.0.0 test report
+# Game 1.0.0 and web player 1.0.1 test report
 
 ## Simulation and assets
 
@@ -16,9 +16,22 @@ The endurance run used invulnerability to exercise later districts independently
 | Android | ARM64 Android 16 emulator. Signed release install, save, update over an earlier signed build, continue, level up and pause. |
 | iOS | Apple silicon iPhone 17 simulator. Touch drag, pounce, pause, rotate, restart and continue. Launched the app from the simulator download. Compiled and inspected the separate unsigned ARM64 device build. |
 | WebGL | Chromium, WebGL 2. Keyboard, mouse, full screen, choices, saves, restart, touch in two orientations, simultaneous touch controls, simulated standard gamepad, persistent button remapping and a Web Audio output meter. |
+| Mobile web | Safari on iPhone 17 Simulator, including a fresh install from Share → Add to Home Screen. Android System WebView 133 on the Android 16 emulator. Checked touch controls, upgrades, pause and rotation. |
 | Website | Thirteen viewport sizes, all 182 gallery entries, individual rank-four descriptions, keyboard navigation, installation and controls dialogs, soundtrack and gameplay video. |
 
 The native Windows checks used Wine. The phone checks used simulators and emulators. Controller input used a simulated standard gamepad. Performance on physical mobile hardware, physical controllers, Intel Macs and native Windows machines remains unverified. The macOS app is ad hoc signed. The device IPA needs signing and provisioning. This release has no App Store or TestFlight listing.
+
+## Public game
+
+The browser test played from the public URL with ordinary inputs and no invulnerability. It picked Jingle Bell, beat Lord Ramen and reached the market with 93 tickets. A Neon Ribbon upgrade left 78 tickets, a reroll left 70, and the next shift segment opened on wave 4 in Sugar Wharf. A separate run in Chromium saved the shift, disabled network access, reloaded the page and resumed play from the offline cache.
+
+On a fresh iPhone simulator, the Safari test started a shift, dragged to move, pounced, paused, rotated to landscape and back, then saved and returned to the title with Continue available. The Home Screen game launched without the browser bars, advanced to level 2, upgraded Lucky Fish and stayed paused across five rotations.
+
+## Web player update
+
+In the first web player, Android WebView on an emulator could stretch a portrait frame after rotating a paused game. The canvas dimensions changed, but the graphics driver reported an empty drawing buffer. The updated player requests a WebGL 2 context without the unused depth and stencil attachments. The game draws its sprites in order. In a local Android WebView test with the exported player, all 41 orientation changes kept the drawing buffer nonempty. The Chromium tests also check that the canvas and its drawing buffer have the same dimensions after rotation.
+
+Chromium with software rendering can log texture format probes and audio length requests while Unity is loading. After loading, the audio meter confirmed both looping tracks and short effects with nonzero output. On one iOS simulator session a generic script alert appeared when opening the share sheet. The same share action and five subsequent rotations completed normally. No repeatable trigger was found.
 
 ## Repeating checks
 

@@ -2,6 +2,12 @@ Gizmo’s first shift begins on Lantern Row. Pick your tabby, take a favorite to
 
 **[Play the full game in your browser](https://nearbycoder.github.io/tabby/play/)** · [Gameplay video](https://nearbycoder.github.io/tabby/media/gameplay.mp4) · [Browse the toys and spirits](https://nearbycoder.github.io/tabby/#toys)
 
+## Web player 1.0.1
+
+This patch fixes a stretched or frozen picture on some Android WebView rotations. The 2D player now skips unused depth and stencil buffers. This keeps the same artwork, resolution, controls and local save format. Self-hosters should replace the complete Web folder. Existing browser players can close all game tabs and reopen the game online to pick up the new cache.
+
+The native apps, Unity game data and soundtrack are unchanged from 1.0.0. Only the web package and checksums changed.
+
 ## Inside the game
 
 - 120 illustrated spirits across 10 districts, including 10 bosses with changing attack patterns

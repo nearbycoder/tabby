@@ -120,8 +120,18 @@ try{
     await touch('touchEnd')
     await page.touchscreen.tap(365,22)
     await screen(page,'Pause')
-    await page.setViewportSize({width:844,height:390})
-    await pause(650)
+    // Verify the backing buffer as well as CSS dimensions. On some drivers
+    // the canvas can stretch the last portrait frame over the new layout.
+    for (const [width,height] of [[844,390],[390,844],[915,345],[412,848],[844,390]]) {
+      await page.setViewportSize({width,height})
+      await page.waitForFunction(([w,h])=>{
+        const c=document.querySelector('#canvas'), gl=c.getContext('webgl2')
+        const attrs=gl.getContextAttributes()
+        return c.width===2*w && c.height===2*h && !attrs.depth && !attrs.stencil &&
+          gl.drawingBufferWidth===c.width && gl.drawingBufferHeight===c.height
+      },[width,height],{timeout:5000})
+      await screen(page,'Pause')
+    }
     await frame(page,'touch-landscape')
     await page.touchscreen.tap(421,242)
     await screen(page,'Hunt')

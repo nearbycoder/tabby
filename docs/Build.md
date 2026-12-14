@@ -45,6 +45,8 @@ Verify downloads in the directory containing all eight artifacts and the checksu
 shasum -a 256 -c SHA256SUMS.txt
 ```
 
+For a change limited to the HTML player, `Tools/package.sh --web-only` starts with the previous verified downloads in `Release/` and the Unity runtime in `Builds/Web/`. It regenerates the site, the Web ZIP and the manifest. The seven other packages keep their original checksums.
+
 ## Refreshing original assets
 
 Use Node 22.15 or later for the small rasterizer and synthesis tools. The image sheets and their prompts are checked in. The Unity editor packs the source images using its own texture reader.
@@ -84,4 +86,19 @@ SITE_URL=https://nearbycoder.github.io/tabby/ npm run test:offline
 
 Local tests serve disk files to an isolated browser using Playwright request routing. Setting `SITE_URL` to a deployed website with a trailing slash runs the same tests over the network. The offline check requires a secure deployed origin. `shift.mjs` uses ordinary inputs and randomized game rolls, so the test player can lose a run.
 
-The iOS interaction test uses a dedicated simulator. Create a fresh Apple silicon iPhone 17 simulator, write its UDID to `Builds/ios-qa-id` and run `Tests/ios.sh` after a simulator build. The test runner uses Ruby and installs the Xcodeproj gem into the ignored build directory. Review its screen attachments in `Builds/iOS-uitest/`. For Android testing, source `Tests/android-env.sh` in a Bash shell to use a separate emulator directory.
+### Mobile interaction tests
+
+On Apple silicon, use Xcode with an installed iOS runtime that supports the iPhone 17. Each command creates its own simulator with empty storage and removes it on exit. The native check uses the simulator player built above. The Safari check opens the deployed game and requires a network connection.
+
+```sh
+Tests/ios.sh
+GIZMO_WEB_QA=1 Tests/ios.sh
+```
+
+Set `GIZMO_IOS_RUNTIME` to a simulator runtime identifier if you have several installed. Set `SITE_URL` to another site root with a trailing slash to test a different web deployment. The runner uses Ruby and installs the Xcodeproj gem into the ignored build directory. Review its screen attachments in `Builds/iOS-uitest/`. For Android testing, source `Tests/android-env.sh` in a Bash shell to use a separate emulator directory.
+
+### Public release checks
+
+After deploying, keep the exact export in `Builds/Pages/`. Run `node Tests/published.mjs` from the repository root to compare SHA-256 digests for every published file and both directory URLs with the local files. Set `SITE_URL` to override the default site. Rebuilding the Unity player can change its bytes, even from the same source.
+
+Use `node Tests/published.mjs --downloads` to also check the links on the site, compare the published checksum manifest with `Release/SHA256SUMS.txt`, and stream and verify all eight GitHub downloads. This transfers about 400 MB including the website.

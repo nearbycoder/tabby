@@ -5,7 +5,8 @@ base = File.expand_path("../../Builds/iOS-uitest", __dir__)
 FileUtils.mkdir_p(base)
 project = Xcodeproj::Project.new(File.join(base, "TestNight.xcodeproj"))
 test = project.new_target(:ui_test_bundle, "NightScreens", :ios, "16.0", nil, :swift)
-test.add_file_references([project.main_group.new_file(File.join(__dir__, "GizmoTests.swift"))])
+source = ENV["GIZMO_WEB_QA"].to_s.empty? ? "GizmoTests.swift" : "GizmoWebTests.swift"
+test.add_file_references([project.main_group.new_file(File.join(__dir__, source))])
 test.build_configurations.each do |cfg|
   cfg.build_settings["GENERATE_INFOPLIST_FILE"] = "YES"
   cfg.build_settings["PRODUCT_BUNDLE_IDENTIFIER"] = "com.nearbycoder.NightScreens"

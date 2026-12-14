@@ -1,4 +1,4 @@
-Gizmo’s Night Shift 1.0.0
+Gizmo’s Night Shift • Web player 1.0.1
 
 Play online at https://nearbycoder.github.io/tabby/play/
 

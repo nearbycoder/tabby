@@ -10,6 +10,38 @@ out="$work/out"
 mkdir -p "$out" "$work/desktop" "$work/phone/Payload" "$work/sim" "$work/web" "$work/music"
 prefix=GizmosNightShift
 player="$prefix.app"
+copy_runtime() {
+  mkdir -p "$2"
+  rsync -a --exclude='.DS_Store' --exclude='*.pdb' --exclude='*.dSYM' --exclude='*.log' \
+    --exclude='*BackUpThisFolder*' --exclude='*DoNotShip*' "$1/" "$2/"
+}
+
+package_web() {
+  node Tools/export-site.mjs
+  copy_runtime Builds/Pages/play "$work/web/$prefix-Web"
+  cp docs/Web.txt "$work/web/$prefix-Web/README.txt"
+  (cd "$work/web"; zip -Xqr "$out/$prefix-Web.zip" "$prefix-Web")
+}
+
+# Repackage the web shell without changing a single byte in the native
+# downloads. Start with a verified, complete release and stage everything.
+if [[ "${1:-}" == --web-only ]]; then
+  (cd Release && shasum -a 256 -c SHA256SUMS.txt)
+  for asset in macOS.zip Windows.zip Linux.tar.gz Android.apk iOS-Simulator.zip iOS-unsigned.ipa Soundtrack.zip; do
+    cp "Release/$prefix-$asset" "$out/"
+  done
+  package_web
+  (
+    cd "$out"
+    unzip -tq "$prefix-Web.zip"
+    shasum -a 256 "$prefix"-* > SHA256SUMS.txt
+    shasum -a 256 -c SHA256SUMS.txt
+  )
+  cp "$out/$prefix-Web.zip" "$out/SHA256SUMS.txt" Release/
+  exit 0
+fi
+if (( $# )); then echo "Usage: $0 [--web-only]" >&2; exit 2; fi
+
 mac="$PWD/Builds/Mac/$player"
 sim="$PWD/Builds/Derived-Simulator/Build/Products/Release-iphonesimulator/$player"
 device="$PWD/Builds/Derived-iOS/Build/Products/Release-iphoneos/$player"
@@ -22,11 +54,6 @@ archs=$(lipo -archs "$mac/Contents/MacOS/Gizmo's Night Shift")
 [[ " $archs " == *" arm64 "* && " $archs " == *" x86_64 "* ]]
 ditto -c -k --keepParent --norsrc --noextattr --noqtn "$mac" "$out/$prefix-macOS.zip"
 
-copy_runtime() {
-  mkdir -p "$2"
-  rsync -a --exclude='.DS_Store' --exclude='*.pdb' --exclude='*.dSYM' --exclude='*.log' \
-    --exclude='*BackUpThisFolder*' --exclude='*DoNotShip*' "$1/" "$2/"
-}
 copy_runtime Builds/Windows "$work/desktop/$prefix"
 (cd "$work/desktop"; zip -Xqr "$out/$prefix-Windows.zip" "$prefix")
 copy_runtime Builds/Linux "$work/linux/$prefix"
@@ -50,10 +77,7 @@ done
 (cd "$work/phone"; zip -Xqr "$out/$prefix-iOS-unsigned.ipa" Payload)
 (cd "$work/sim"; zip -Xqr "$out/$prefix-iOS-Simulator.zip" "$player")
 
-node Tools/export-site.mjs
-copy_runtime Builds/Pages/play "$work/web/$prefix-Web"
-cp docs/Web.txt "$work/web/$prefix-Web/README.txt"
-(cd "$work/web"; zip -Xqr "$out/$prefix-Web.zip" "$prefix-Web")
+package_web
 
 score=Game/Assets/Resources/Audio
 tracks="$work/music/$prefix-Soundtrack"

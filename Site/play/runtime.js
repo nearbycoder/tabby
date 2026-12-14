@@ -74,6 +74,14 @@ async function launch() {
     document.body.appendChild(loader)
   })
   const maxScale = Math.sqrt(3100000/Math.max(1, innerWidth*innerHeight))
+  // Unity reuses the context on its canvas. The Ink shader draws everything
+  // in order (ZWrite Off, ZTest Always) and never uses a stencil. Allocating
+  // either attachment can break Android WebView's framebuffer on rotation.
+  const gl = canvas.getContext('webgl2', {
+    alpha:true, antialias:false, depth:false, stencil:false,
+    premultipliedAlpha:false, powerPreference:'high-performance'
+  })
+  if (!gl) return failed('Gizmo needs WebGL 2. Check hardware acceleration or try another browser.')
   await createUnityInstance(canvas, {
     dataUrl:'./Build/Web.data.unityweb',
     frameworkUrl:'./Build/Web.framework.js.unityweb',

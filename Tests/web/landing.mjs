@@ -51,12 +51,26 @@ try {
     assert.equal(await root.locator('.tile').nth(1).getAttribute('aria-pressed'),'true')
   }
   assert.equal(names.size,182);assert.equal(positions.size,182)
-  assert.equal(await page.locator('a[data-file][href*="/releases/download/v1.0.0/GizmosNightShift-"]').count(),7)
+  assert.equal(await page.locator('a[data-file][href*="/releases/download/v1.0.1/GizmosNightShift-"]').count(),8)
   for(const dialog of ['controls','ios']){
     await page.locator('[data-dialog="'+dialog+'"]').click()
     assert.equal(await page.locator('#'+dialog).isVisible(),true)
     await page.keyboard.press('Escape')
     await page.locator('#'+dialog).waitFor({state:'hidden'})
+  }
+  for (const [width,height] of [[320,568],[390,844],[844,390],[1280,800]]) {
+    await page.setViewportSize({width,height})
+    await page.locator('[data-dialog=ios]').click()
+    const ios=page.locator('#ios')
+    assert.equal(await ios.evaluate(d=>d.scrollWidth<=d.clientWidth),true)
+    assert.equal(await ios.locator('a[href*="/releases/download/"]').count(),2)
+    if(width===390 || width===1280)await frame(page,'ios-dialog-'+width)
+    const simulator=ios.locator('[data-file="iOS-Simulator.zip"]')
+    await simulator.scrollIntoViewIfNeeded()
+    const box=await simulator.boundingBox()
+    assert.ok(box.y>0 && box.y+box.height<=height)
+    await page.keyboard.press('Escape')
+    await ios.waitFor({state:'hidden'})
   }
   await page.locator('#sound').click()
   await page.waitForSelector('#sound[aria-pressed=true]')
