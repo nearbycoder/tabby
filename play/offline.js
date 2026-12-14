@@ -1,7 +1,7 @@
 // The packaging script replaces this value each time the player changes.
 const root = new URL('./',self.location.href)
 const prefix = 'gizmo-nightshift-'+encodeURIComponent(root.pathname)+'-'
-const version = prefix+'ce45152b81aa30223d73'
+const version = prefix+'4c6c6432860212d7fc63'
 const files = [
   './','./index.html','./runtime.js','./screen.css','./manifest.webmanifest',
   './assets/app-192.png','./assets/app-512.png','./assets/gizmo.png','./assets/jersey.woff2',
