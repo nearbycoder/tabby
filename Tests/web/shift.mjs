@@ -73,12 +73,21 @@ try {
       await page.waitForTimeout(220)
       console.log('Level choice',count,'at',Math.round(hunt/1000),'seconds of play')
     }else if(current==='Market'){
+      // Let the transition finish. The game deliberately ignores the input
+      // that caused a menu to open and its first 150 ms of accidental repeats.
+      await page.waitForTimeout(430)
       await frame(page,label+'-market')
+      const ticketCounter=()=>page.screenshot({clip:{x:94,y:461,width:48,height:27}})
+      const before=await ticketCounter()
       await press('1')
-      await page.waitForTimeout(280)
+      await page.waitForTimeout(420)
       await frame(page,label+'-bought')
+      const after=await ticketCounter()
+      assert.ok(!after.equals(before),'No change to market funds after purchase')
       await press('r')
-      await page.waitForTimeout(250)
+      await page.waitForTimeout(390)
+      assert.ok(!(await ticketCounter()).equals(after),'No change to market funds after reroll')
+      await frame(page,label+'-rerolled')
       await page.mouse.click(569,475)
       await page.waitForSelector('html[data-page=Hunt]',{state:'attached',timeout:5500})
       await page.waitForTimeout(750)
